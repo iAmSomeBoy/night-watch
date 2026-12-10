@@ -24,7 +24,8 @@ class H(BaseHTTPRequestHandler):
         self.wfile.write(data)
 
     def do_GET(self):
-        if self.path.split("?")[0] == "/health":
+        path = self.path.split("?")[0]
+        if path in ("/", "/health"):
             self._send(200, {"status": "ok"})
         else:
             self._send(404, {"error": "NOT_FOUND"})

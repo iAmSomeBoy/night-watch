@@ -3,7 +3,7 @@
 Pure Python 3 standard library. No dependencies. `python server.py` (reads `PORT`, default 8000).
 
 Files
-- `server.py`  HTTP server (`GET /health`, `POST /decide`)
+- `server.py`  HTTP server (`GET /`, `GET /health`, `POST /decide`)
 - `engine.py`  validation, per-session ordering (gap timeout, duplicates, STALE_SEQ), ledger, holds, freeze, verdicts
 - `rules_eval.py`  keyword table: facts, features (data-driven catalog), operators with strict types
 - `compiler.py`  deterministic English -> rule compiler (outcome extraction, grouping grammar, keyword resolution)
